@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // Объект с функциями для обработки массива
+        let mathUtils = {
+            // 1. Сумма элементов массива
+            getSum: function (arr) {
+                let res = 0;
+                for (let num of arr) {
+                    res += num;
+                }
+                return res;
+            },
+
+            // 2. Сумма квадратов элементов массива
+            getSquareSum: function (arr) {
+                let res = 0;
+                for (let num of arr) {
+                    res += num * num;
+                }
+                return res;
+            },
+
+            // 3. Сумма кубов элементов массива
+            getCubeSum: function (arr) {
+                let res = 0;
+                for (let num of arr) {
+                    res += num * num * num;
+                }
+                return res;
+            }
+        };
+
+        // Пример использования:
+        let nums = [1, 2, 3];
+        console.log(mathUtils.getSum(nums));       // 6
+        console.log(mathUtils.getSquareSum(nums)); // 14
+        console.log(mathUtils.getCubeSum(nums));   // 36
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

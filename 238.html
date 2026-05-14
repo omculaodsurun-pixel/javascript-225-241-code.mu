@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 1. Function Declaration (выражение справа не влияет на тип)
+        function func() {
+            console.log('!');
+        }
+        +1;
+
+        // 2. Function Declaration (аналогично первому, +1 воспринимается как отдельная команда)
+        function func() {
+            console.log('!');
+        } + 1;
+
+        // 3. Function Expression (плюс в самом начале делает функцию выражением)
+        +function func() {
+            console.log('!');
+        } + 1;
+
+        // 4. Function Expression (незавершенный плюс сверху "захватывает" функцию)
+        +
+            function func() {
+                console.log('!');
+            } + 1;
+
+        // 5. Function Declaration (+ 1 — это законченная команда, функция идет следом)
+        + 1
+        function func() {
+            console.log('!');
+        } + 1;
+
+        // 6. Function Declaration (выражение справа не делает функцию выражением)
+        function func() {
+            console.log('!');
+        } + console.log('!');
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

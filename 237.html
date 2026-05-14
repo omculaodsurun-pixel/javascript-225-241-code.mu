@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 1. Function Expression (минус перед функцией делает её частью выражения)
+        -
+            function func() {
+                console.log('!');
+            }
+
+            // 2. Function Declaration (точка с запятой завершила предыдущую команду)
+            - 1;
+        function func() {
+            console.log('!');
+        }
+
+        // 3. Function Declaration (JS автоматически поставит точку с запятой после -1)
+        -1
+        function func() {
+            console.log('!');
+        }
+
+        // 4. Function Declaration (число 1 — это законченное выражение, функция идет следом)
+        1
+        function func() {
+            console.log('!');
+        }
+
+        // 5. Function Expression (выражение -1- не закончено, функция становится его частью)
+        -1 -
+            function func() {
+                console.log('!');
+            }
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

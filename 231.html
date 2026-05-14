@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 1. Function Declaration: доступна до объявления
+        func1();
+
+        function func1() {
+            console.log('Function Declaration работает');
+        }
+
+        // 2. Function Expression: не доступна до объявления (вызовет ошибку)
+        // func2(); // Ошибка: Cannot access 'func2' before initialization
+
+        let func2 = function () {
+            console.log('Function Expression работает');
+        };
+
+        func2(); // Здесь работает корректно
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

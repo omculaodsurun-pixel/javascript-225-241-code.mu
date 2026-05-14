@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 1. Создаем массив с тремя функциями
+        let arr = [
+            function () { return 1; },
+            function () { return 2; },
+            function () { return 3; }
+        ];
+
+        // 2. Выводим число 3, вызвав третью функцию
+        console.log(arr[2]());
+
+        // 3. Выводим сумму результатов функций без цикла
+        console.log(arr[0]() + arr[1]() + arr[2]());
+
+        // 4. Перебираем массив циклом и выводим результаты
+        for (let func of arr) {
+            console.log(func());
+        }
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

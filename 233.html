@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 1. Function Declaration (простое объявление с именем)
+        function func() {
+            console.log('!');
+        }
+
+        // 2. Function Expression (присваивание в переменную)
+        let func = function () {
+            console.log('!');
+        }
+
+            // 3. Function Expression (стоит после оператора +)
+            + function () {
+                console.log('!');
+            }
+
+        // 4. Function Expression (стоит после оператора !)
+        !function func() {
+            console.log('!');
+        }
+
+            // 5. Function Expression (стоит после оператора -)
+            - function func() {
+                console.log('!');
+            }
+
+        // 6. Function Expression (участвует в операции сложения)
+        1 + function func() {
+            console.log('!');
+        }
+
+            // 7. Function Expression (заключена в группирующие скобки)
+            (function func() {
+                console.log('!');
+            })
+
+        // 8. Function Expression (передана как аргумент в функцию)
+        console.log(
+            function () {
+                console.log('!');
+            }
+        );
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>s
